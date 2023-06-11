@@ -10,4 +10,7 @@ Second approach (two shapes with two light points)
 
 ![image](https://github.com/jsilvcast/opengl_phong/assets/47562043/cebd7953-8f23-4e09-b16c-2f5b7b9be842)
 
+Third and fourth approach with diffuse and specular textures
+
+![image](https://github.com/jsilvcast/opengl_phong/assets/47562043/9b89204e-018d-486a-975f-fd88808f83d1)
 
